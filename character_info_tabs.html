@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Character Info Tabs - Guest 666 & Veeronica</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  min-height: 100vh;
+  align-items: flex-start;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tab {
+  flex-grow: 1;
+  text-align: center;
+  padding: 1rem 0;
+  cursor: pointer;
+  font-weight: 700;
+  color: #a0f0d1;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s ease, color 0.3s ease;
+  user-select: none;
+}
+
+.tab.active {
+  border-color: #00ffab;
+  color: #00ffab;
+  background: rgba(0, 255, 171, 0.15);
+}
+
+.tab:hover:not(.active) {
+  color: #55ffbd;
+}
+
+.content {
+  padding: 2rem 3rem;
+  max-height: 600px;
+  overflow-y: auto;
+  color: #dce1e6;
+}
+
+h2 {
+  color: #fefefe;
+  margin-top: 0;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+
+h3 {
+  margin-bottom: 0.4rem;
+  color: #00ffa8;
+}
+
+p, ul {
+  line-height: 1.6;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  white-space: pre-wrap;
+}
+
+.separator {
+  margin: 2rem 0 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  color: #a0f0d1;
+  font-weight: 700;
+}
+
+.quote {
+  font-style: italic;
+  color: #8fffe1;
+  margin-bottom: 1rem;
+}
+
+.footer {
+  font-size: 0.9rem;
+  color: #888;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0,255,171,0.5);
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding: 1rem 1.5rem;
+  }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="tabs">
+    <div class="tab active" data-tab="guest666">GUEST 666</div>
+    <div class="tab" data-tab="veeronica">Veeronica</div>
+  </div>
+  <div class="content" id="content">
+  </div>
+</div>
+<script>
+const guest666 = `
+<div class="separator">GENERAL INFO</div>
+<h2>GUEST 666</h2>
+<p>Cursed with their name from the moment of their existence, he had managed to find solace in Noob. Someone who saw them for they were inside, but that ideal reality would not last. Guest 666 will viciously rip and tear through any obstacle in her way, feasting on the bloodshed and carnage to empower his abilities.</p>
+
+<div class="separator">STATS</div>
+<p>
+Difficulty: ★★★★★
+<br>Health: 100
+<br>Regular Speed: 12
+<br>Sprinting Speed: 26
+<br>Max Stamina: 100
+<br>Stamina Loss per sec: 10
+<br>Stamina Gain per sec: 20
+<br>Terror Radius: 80 studs
+</p>
+
+<div class="separator">PASSIVES</div>
+<h3>MANIC FIXATION</h3>
+<div class="quote">"Have you not heard the legend of Guest 666?" - Random Robloxian</div>
+<p>While <b><font color="rgb(200, 0, 0)">Guest 666</font></b> runs towards Survivors highlighted by their abilities, he will gradually gain speed, up to 10%. This gained speed will grow stronger if the highlighted Survivor is not currently in chase with her, up to 20%.</p>
+
+<h3>BLOODHOUND</h3>
+<div class="quote">"I know you hate that name... so how about Sixer instead?" - [translate:]</div>
+<p>Many of <b><font color="rgb(200, 0, 0)">Guest 666</font></b>'s attacks will inflict <b>Hemmorhage</b>. While a Survivor is inflicted with <b>Hemmorhage</b>, vines will begin to cover their health bar. <b>Any health the vines are covering cannot be healed back.</b> Survivors inflicted will also occasionally drop Blood Orbs, giving <b><font color="rgb(200, 0, 0)">Guest 666</font></b> 5 Blood on contact. Blood Orbs drop faster if the Survivor is sprinting, but slower in chase. <b>Hemmorhage</b> can be removed by other Survivors. <b><font color="rgb(200, 0, 0)">Guest 666</font></b> starts with 20 Blood, and a maximum of 100. Collecting Blood Orbs will reduce <b><font color="rgb(200, 0, 0)">Guest 666</font></b>'s cooldowns by 0.5s for each Blood Orb collected. Killing a Survivor will grant <b><font color="rgb(200, 0, 0)">Guest 666</font></b> 30 Blood. All of <b><font color="rgb(200, 0, 0)">Guest 666</font></b>'s attacks hit multiple players at once.</p>
+
+<div class="separator">ABILITIES</div>
+<h3>CARVING SLASH</h3>
+<div class="quote">"The legend says that Guest 666 could use admin commands and stuff... pretty gnarly..." - Random Robloxian</div>
+<p>Damage: 25
+<br>Windup: 0.55s
+<br>Linger: 0.25s
+<br>Length: 7.25 studs
+<br><b><font color="rgb(200, 0, 0)">Guest 666</font></b> slashes forward with their claws. If this button is held down for 0.3s and <b><font color="rgb(200, 0, 0)">Guest 666</font></b> has 40 or more Blood, she will follow the slash with Eviscerate. Landing this move will grant 10 Blood.</p>
+
+<h3>EVISCERATE</h3>
+<div class="quote">"Have you never tried this? Give it a bite!" - [translate:] </div>
+<p>Damage: 50
+<br>Windup: 0.35s
+<br>Linger: 0.20s
+<br>Length: 7 studs
+<br>Cooldown: 8s
+<br><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will lunge forward and bite down. Hit Survivors will be afflicted with <b>Hemmorhage</b>. Inflicting <b>Hemmorhage</b> this way reduces Carving Slash's cooldown. This move will take away 20 Blood on use, but will grant 15 blood and reduce the cooldown of Eviscerate by 50% on hit.</p>
+
+<h3>DEMONIC PURSUIT</h3>
+<div class="quote">"Guest 666 is a demon bro, I swear on my robux they are." - Random Player</div>
+<p>Damage: 26 - 50
+<br>Windup: 0.3 - 1.0s
+<br>Cooldown: 30s
+<br><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will crouch down, preparing a leap. By holding the button, this leap can be charged to deal more damage and travel further. By aiming upwards, <b><font color="rgb(200, 0, 0)">Guest 666</font></b> can <b>jump upwards</b> instead of leaping directly forward. If <b><font color="rgb(200, 0, 0)">Guest 666</font></b> makes contact with a Survivor while airborne or for the first 0.5s of a leap, they will pin them down. If a Survivor is successfully pinned, <b><font color="rgb(200, 0, 0)">Guest 666</font></b> will slash them 4 times and throw them to the side, inflicting <b>Hemmorhage</b>. Successfully landing this ability grants <b><font color="rgb(200, 0, 0)">Guest 666</font></b> 20 Blood. During Blood Hunt, this ability will deal more damage depending on how long a Survivor has had <b>Hemmorhage</b>. (+5 for every unhealable health point)</p>
+
+<h3>INFERNAL CRY</h3>
+<div class="quote">"That voice I heard... it was horrible." - [translate:]</div>
+<p>Damage: 45
+<br>Windup: 0.4s
+<br>Range: 12 studs
+<br>Cooldown: 20s
+<br><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will roar, producing a piercing shockwave. If a Survivor is hit by the shockwave, they will be forced to view <b><font color="rgb(200, 0, 0)">Guest 666</font></b> and will be afflicted with <b>Blindness II</b> for 5s. Hit Survivors will also be Highlighted for 6s. During Blood Hunt, the shockwave deals 60 damage and now additionally grants <b><font color="rgb(200, 0, 0)">Guest 666</font></b> <b>Speed I</b> for 8s and <b>Strength I</b> for 8s on hit.</p>
+
+<h3>BLOOD RUSH</h3>
+<div class="quote">"Guest 666 is real. I saw them with my own two eyes hacking in a game" - Myth Hunter</div>
+<p>Cooldown: 30s<br><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will smell the blood in the air, highlighting every Survivor. The length of the highlight increases with distance from the Survivor, up to 30s at 40 studs. While <b><font color="rgb(200, 0, 0)">Guest 666</font></b> is at maximum blood, this move is replaced with Blood Hunt.</p>
+
+<h3>BLOOD HUNT</h3>
+<div class="quote">"You'll always be my best friend Sixer, through and through!" - [translate:]</div>
+<p><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will produce an ear-splitting cry audible to every Survivor, resetting all of her cooldowns and starting a Blood Hunt that lasts for 45s. For the duration of Blood Hunt:
+<ul>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> and all survivors suffer from many obstructive visuals.</li>
+<li>Several of <b><font color="rgb(200, 0, 0)">Guest 666</font></b>'s abilities are amplified.</li>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> cannot use Blood Rush.</li>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> has their movement speed increased by 5%.</li>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> has their terror radius decreased by 50%.</li>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> cannot be <b>Stunned</b>, instead only gaining <b>Slowness II</b> for 3s.</li>
+<li><b><font color="rgb(200, 0, 0)">Guest 666</font></b> will be able to see the position of <b>all alive Survivors</b> every 5s, appearing as a flashing red highlight. Survivors with <b>Hemmorhage</b> will have a noticably faster flashing highlight and appear white instead of red.</li>
+<li>When <b><font color="rgb(200, 0, 0)">Guest 666</font></b> kills a Survivor, <b>all cooldowns are reset</b> and the duration of Blood Hunt is extended by 5s.</li>
+<li>During a chase, Blood Hunt's timer will decrease twice as slow.</li>
+<li>When a Blood Hunt ends, all Blood is instantly removed and maximum blood is increased by 10.</li>
+<li>While Blood Hunt is active, the round cannot end unless there is only one survivor remaining.</li>
+</ul>
+</p>
+`;
+
+const veeronica = `
+<div class="separator">GENERAL INFO</div>
+<h2>VEERONICA</h2>
+<p>sk8r girl</p>
+
+<div class="separator">STATS</div>
+<p>
+Difficulty: ★★★★★
+<br>Health: 100
+<br>Regular Speed: 12
+<br>Sprinting Speed: 26
+<br>Max Stamina: 100
+<br>Stamina Loss per sec: 10
+<br>Stamina Gain per sec: 20
+</p>
+
+<div class="separator">PASSIVES</div>
+<h3>METAL FRAME</h3>
+<div class="quote">roger roger</div>
+<p>Veeronica cannot use standard healing items like Medkits or Elliot's Pizza. Instead, Veeronica has a rechargeable battery that she can use to heal herself, up to 50 HP at 100% charge. Veeronica will begin the round with 70% of her Battery charged. Completing Generator puzzles will fill 20% of her Battery.</p>
+
+<div class="separator">ABILITIES</div>
+<h3>VANDALISM</h3>
+<div class="quote">HEY! *whistle*</div>
+<p>Veeronica will equip/unequip her spray paint, at which point she can spray Graffiti onto a wall by left clicking and holding. Veeronica is able to destroy her own Graffiti by holding Spacebar near her Graffiti with her can out. Graffiti can be placed a maximum of 15 studs away from eachother. Graffiti have 5 health and can be destroyed by the Killer. Once three Graffiti are placed, a Zone will appear. While Veeronica is in this Zone:
+<ul>
+<li>She is able to use Sk8</li>
+<li>Sk8 uses much less stamina</li>
+<li>Broadcast abilities are amplified</li>
+</ul>
+Additionally, her Battery will gain charge while the Killer is inside this zone. If any of her Graffiti are destroyed while a Zone is active, the Zone will immediately disappear and this move will go on cooldown for 10s.</p>
+
+<h3>SK8</h3>
+<div class="quote">subway surfers gameplay in the corner</div>
+<p>Cooldown: 12s<br>Can only be used when inside a Graffiti Zone. Veeronica begins skating at 1.15x her running speed, while using 0.85/1.15x her stamina while inside/outside the Zone. While skating, Veeronica has extremely limited turn control. Upon crashing into a wall or the Killer, Veeronica will take 15 self-damage and be afflicted with <b>Slowness IV</b> for 2.5s. Veeronica can stop skating at any time by recasting the ability. If Veeronica runs out of Stamina, <b>Sk8 will end immediately.</b></p>
+
+<h3>SK8 - TRICK</h3>
+<div class="quote">NO WAY....</div>
+<p>Cooldown: 15s<br>When approaching a collidable surface, Veeronica will glow and can perform a Trick with Spacebar to rebound off of it! Doing this grants her full air control while airborne, as well as 20 Stamina and a speed boost while in the air. Attempting to Trick on nothing will still place Trick on cooldown.</p>
+
+<h3>BROADCAST</h3>
+<div class="quote">subway surfers gameplay in the corner</div>
+<p>Cooldown: 1s<br>Switches between 3 channels, which affect the behavior of Sk8:<br><b>* Phase</b><br>- Upon colliding with a Killer, gain <b>Resistance II</b> for 3s and <b>Speed IV</b> for 1s and phase through them.<br>- If Veeronica is inside her Zone when she phases through a Killer, the <b>Resistance</b> level will be increased to <b>IV</b>.<br>- This effect can only be used once per Sk8.<br>- Additionally, Veeronica will rebound off walls that she collides with instead of crashing into them, though this will still deal 8 self-damage.<br><b>* Bumper</b><br>- Upon crashing into a Killer, Veeronica will knock them back, and charge her Battery by 15%.<br>- Crashing into a Killer this way will deal no self damage, but will still inflict Veeronica with <b>Slowness II</b> for 3s.<br>- If Veeronica is inside her Zone, knockback power will be increased by 50% and <b>Slowness</b> on crash decreased to <b>I</b> for 2s.<br>- Sk8 will immediately end once Veeronica crashes into a Killer.<br><b>* Mobile</b><br>- Trick's increased turn control lingers for 1s after landing.<br>- If Veeronica is inside her Zone, turn control lingers for 2s.<br>- Veeronica will take <b>3x</b> more self damage from crashing while on this channel.<br>These effects <b>cannot</b> be switched through during Sk8.</p>
+
+<h3>ACTIVATE BATTERY</h3>
+<div class="quote">oktoberfest</div>
+<p>Cooldown: 15s<br>Veeronica begins slowly healing herself with her Battery. Healing will stop if maximum health is reached, Battery charge runs out, or Veeronica takes damage.</p>
+`;
+
+const tabs = document.querySelectorAll('.tab');
+const content = document.getElementById('content');
+
+function setActiveTab(tabName) {
+  tabs.forEach(tab => {
+    if (tab.dataset.tab === tabName) {
+      tab.classList.add('active');
+    } else {
+      tab.classList.remove('active');
+    }
+  });
+
+  if (tabName === 'guest666') {
+    content.innerHTML = guest666;
+  } else if (tabName === 'veeronica') {
+    content.innerHTML = veeronica;
+  }
+}
+
+// Initialize default tab
+setActiveTab('guest666');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    setActiveTab(tab.dataset.tab);
+  });
+});
+</script>
+</body>
+</html>
